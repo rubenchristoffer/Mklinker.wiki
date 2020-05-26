@@ -23,5 +23,5 @@ The link type is by default set to `default`, which means that the `linker` you 
 
 # Using variables in commands
 1.  Run `mklinker addvar [NAME] [VALUE]` to add a new variable (e.g. `mklinker addvar user /home/user`)
-1.  To replace variable value you can run `mklinker addvar [NAME] [VALUE] -f`
+1.  To replace variable value you can run `mklinker addvar [NAME] [VALUE] --force`
 1.  After adding variable, you can include it in links like this: `mklinker addlink ?user?/userfile ./LinkToUserFile`, which will be resolved to `mklinker addlink /home/user/userfile ./LinkToUserFile` **when running the linkall command** (it is stored as `?user?/userfile` in the actual config file)
