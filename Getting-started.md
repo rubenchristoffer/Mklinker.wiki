@@ -39,7 +39,7 @@ You can create a variable called "user" with the value "/home/user". Then, inste
 
 This way, if you later want to use the source path of another user, let's say _"/home/anotheruser/documents"_, all you have to do is change the "user" variable to _"/home/anotheruser"_ and the rest of the config can be left untouched. This is especially important if you want to share your config file with other people without the possibility to use relative paths, as their paths will most likely differ from yours.  
 
-_TIP: It is also possible to use multiple variables and nested variables. E.g. "?drive?/?user?/staticfoldername/?foldername?" would be considered a valid source / target path_
+_**TIP:** It is also possible to use multiple variables and nested variables. E.g. "?drive?/?user?/staticfoldername/?foldername?" would be considered a valid source / target path_
 
 ## Using variables in commands <a name="usingvariables"></a>
 1.  Run `mklinker addvar [NAME] [VALUE]` to add a new variable (e.g. `mklinker addvar user /home/user`)
