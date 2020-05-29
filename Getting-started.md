@@ -28,7 +28,7 @@ The link type is by default set to `default`, which means that the `linker` you 
 1.  Run `mklinker help` to display help screen
 1.  Run `mklinker help [VERB]` to display help screen for verb (e.g. `mklinker help addlink`)
 
-You can find all commands and their description by running "mklinker help", but they are also available on this wiki [here](../Overview-of-Commands).
+You can find all commands and their description by running "mklinker help", but they are also available on this wiki [here](./Overview-of-Commands).
 
 # What are variables? <a name="variables"></a>
 Variables can be used to avoid copy-pasting the same base path for multiple links. With a variable, you only have to define the base path once and then if you want to change it later you only have to change it in one place instead of multiple places. Take the following example:
